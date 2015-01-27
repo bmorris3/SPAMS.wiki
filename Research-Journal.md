@@ -6,7 +6,8 @@ Independent work: Get to know the `reduction.py` script, play with its guts in i
 Questions: 
 
 
-## Week 2: Intro to optimization in Python, working with light curves
+## Week 2
+Intro to optimization in Python, working with light curves
 
 Independent work: 
 
