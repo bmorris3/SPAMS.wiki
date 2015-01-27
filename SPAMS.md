@@ -1,4 +1,4 @@
-# Journal
+# Research Journal
 
 **Week 1**: Photometry, discussion of light curves, [OSCAAR](https://github.com/OSCAAR/OSCAAR)
 
