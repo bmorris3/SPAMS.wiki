@@ -12,7 +12,7 @@ Stuff in the code I have questions about:
 1. What is expdur (line 81) supposed to be for? When I ran the code it gave me a matrix with all 0s.
 
 2. How did you pick the smoothing constant? In the code it's 2.5. 
-    i.Also, would it make any sense to use different smoothing constants over the course of a night? Because I thought that we would need different smoothings (this is a good word) depending on things like airmass and how high the star is in the sky.
+    1.Also, would it make any sense to use different smoothing constants over the course of a night? Because I thought that we would need different smoothings (this is a good word) depending on things like airmass and how high the star is in the sky.
 
 3.  Question because of my stats class: so in the code you made a line of best fit by defining regression coefficients. I'm pretty sure it's for minimizing error between airmass and the light curve, correct me if I'm wrong. However this isn't too good especially for outliers, which we definitely have in our photometry data.  Line 214 also makes a value for chi squared but it is commented out, why? Also, how hard would it have been to use ANOVA (I only know 1 way anova so far) to determine the variance in the data?
 
