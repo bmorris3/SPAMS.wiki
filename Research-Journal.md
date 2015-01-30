@@ -18,10 +18,11 @@ This isn't directly related to reduction.py but it's something in my class that 
 
 Stuff in the code I have questions about: 
 
-1. What is [expdur (line 81)](https://github.com/bmorris3/SPAMS/blob/master/agileanalysis/reduction.py#L81) supposed to be for? When I ran the code it gave me a matrix with all 0s.
+1. What is [`expdur` (line 81)](https://github.com/bmorris3/SPAMS/blob/master/agileanalysis/reduction.py#L81) supposed to be for? When I ran the code it gave me a matrix with all 0s.
 
-2. How did you pick the smoothing constant? In the code it's 2.5. 
-* Also, would it make any sense to use different smoothing constants over the course of a night? Because  I thought that we would need different smoothings (this is a good word) depending on things like airmass and how high the star is in the sky.
+    * That is a vector that was intended to be filled with the durations of each exposure. The line you're referring to is just setting up the vector to be filled in later with meaningful values, and I think the script just isn't filling in that vector right now (because I didn't actually need it).
+
+2. How did you pick the smoothing constant? In the code it's 2.5. Also, would it make any sense to use different smoothing constants over the course of a night? Because  I thought that we would need different smoothings (this is a good word) depending on things like airmass and how high the star is in the sky.
 
 3.  Question because of my stats class: so in the code you made a line of best fit by defining regression coefficients. I'm pretty sure it's for minimizing error between airmass and the light curve, correct me if I'm wrong. However this isn't too good especially for outliers, which we definitely have in our photometry data.  [Line 214](https://github.com/bmorris3/SPAMS/blob/master/agileanalysis/reduction.py#L214) also makes a value for chi squared but it is commented out, why? Also, how hard would it have been to use ANOVA (I only know 1 way anova so far) to determine the variance in the data?
 
