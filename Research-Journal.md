@@ -1,3 +1,12 @@
+### Week 2
+Intro to optimization in Python, working with light curves
+
+Independent work: 
+
+Questions: 
+
+***
+
 ### Week 1
 Photometry, discussion of light curves, [OSCAAR](https://github.com/OSCAAR/OSCAAR)
 
@@ -20,12 +29,3 @@ Stuff in the code I have questions about:
 
 5.  Line 74 and 75, fluxes and error are the same. Why?
 ***
-
-
-### Week 2
-Intro to optimization in Python, working with light curves
-
-Independent work: 
-
-Questions: 
-
