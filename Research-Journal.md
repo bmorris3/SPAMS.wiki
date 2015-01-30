@@ -1,7 +1,7 @@
 ### Week 2
 Intro to optimization in Python, working with light curves
 
-Independent work: 
+Independent work: Reread the [chi^2 notebook](http://nbviewer.ipython.org/github/bmorris3/SPAMS/blob/master/proposals/chi2.ipynb). Make some fake data with random normal noise, use [`np.polyfit()`](http://docs.scipy.org/doc/numpy/reference/generated/numpy.polyfit.html) to fit the fake data and show that you can recover the functional form of the data.
 
 Questions: 
 
