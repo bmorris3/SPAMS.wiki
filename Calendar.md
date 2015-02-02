@@ -9,6 +9,8 @@
 
 * SPAMS time: April 13-19
 
-## Deadlines
+## Other Dates/Deadlines
 
 * [Undergrad Symposium App](http://www.washington.edu/undergradresearch/symposium/timeline/) due Feb 23
+
+* Undergrad Research Symposium [Abstract writing workshops](http://www.washington.edu/undergradresearch/workshops/abstracts/): February 13, 17, 18
