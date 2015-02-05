@@ -1,6 +1,9 @@
 ### Week 3
 Optimization for general functions, update proposal for Q2 resubmission.
 
+
+***
+
 ### Week 2
 Intro to optimization in Python, working with light curves
 
