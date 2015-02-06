@@ -10,6 +10,8 @@ Intro to optimization in Python, working with light curves
 Independent work: Reread the [chi^2 notebook](http://nbviewer.ipython.org/github/bmorris3/SPAMS/blob/master/proposals/chi2.ipynb). Make some fake data with random normal noise, use [`np.polyfit()`](http://docs.scipy.org/doc/numpy/reference/generated/numpy.polyfit.html) to fit the fake data and show that you can recover the functional form of the data.
 
 Questions: 
+##### Doug
+I can't imagine that an n-order polynomial does very well for most data sets. Don't remember if we have talked about this or not, but it seems like we need a more general method of approximating any sort of function. Fourier series have been popping up all over the place in my classes right now and I was wondering if we will be using it as a more general method and how it fares. If we are, is there a function built into numpy/matplotlib that does it for us?
 
 ***
 
