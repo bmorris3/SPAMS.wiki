@@ -1,6 +1,7 @@
 ### Week 3
 Optimization for general functions, update proposal for Q2 resubmission.
 
+Independent work: make your own false time-series data (combinations of trigonometric and polynomial functions, for example) and then use `scipy.optimize.leastsq()` to solve for your input parameters.
 
 ***
 
