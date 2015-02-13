@@ -1,3 +1,48 @@
+### Week 4
+Simple transit models.
+
+Design your own function that makes simulated transit light curves. It doesn't need to be fancy, but it should take a vector of times as an input, and give out a vector of fluxes that look like a transit. There should be arguments to your function that change the depth of the transit and the duration of the transit. 
+
+There are two new files for you to pull: 
+>  regression/fluxes_20150213.txt
+>  regression/times_20150213.txt
+
+These are fluxes and times for a transit. Load the files using the following format: 
+```python
+fluxes = np.loadtxt("fluxes_20150213.txt")
+```
+
+Create a function called `transit()`, using this as your template to start: 
+
+```python
+def transit(t, depth, duration):
+    """
+    Parameters
+    ----------
+
+    t : array
+        array of times of each flux measurement
+
+    depth : float
+        depth of the transit
+
+    duration : array
+        duration of the transit (in the same unit of time as the `t` vector)
+    """
+
+    ... # Put your code in here!
+
+    return something
+```
+
+Don't do any geometry or math or thinking about planets to come up with this function. Only remember that you're manipulating an array of numbers. You want to make an array of numbers that is unity in most places, except at the transit where there's a decrease in the flux by the amount encoded by `depth`, and for a duration `duration`. That's all you need to code for now!
+
+If you get a transit function working, make a script that plots this transit model over the sample data that you've imported, and fiddle with your depth and duration parameters to make a by-eye best fit to the data. If you get this far, then use `leastsq()` to have scipy solve for the best-fit parameters like we did last week. 
+
+If you're interested in learning how the transit models actually work, check out an introduction by [Winn 2011](http://arxiv.org/abs/1001.2010) and the cornerstone paper [Mandel & Agol (2002)](http://arxiv.org/abs/astro-ph/0210099).
+
+***
+
 ### Week 3
 Optimization for general functions, update proposal for Q2 resubmission.
 
