@@ -39,7 +39,20 @@ fluxes = np.loadtxt("fluxes_20150213.txt")
 Fiddle with your depth and duration parameters to make a by-eye best fit to the data. If you get this far, then use `leastsq()` to have scipy solve for the best-fit parameters like we did last week. 
 
 If you're interested in learning how the transit models actually work, check out an introduction by [Winn 2011](http://arxiv.org/abs/1001.2010) and the cornerstone paper [Mandel & Agol (2002)](http://arxiv.org/abs/astro-ph/0210099).
+#####Doug
+So Ada and I struggled a bit with the transit function. Here's a little bit that I have been bashing my head at for longer than I care to admit.
+```python
+import numpy as np
 
+def transit(t, depth, duration):
+    transitflux=np.ones(t,dtype=np.float)
+    transdrop=depth*np.ones(duration,dtype=np.float)
+    offset = 10
+    for i in range(0, len(transdrop)):
+        transitflux[i+offset]-=transdrop[i]
+    return transitflux
+```
+This does roughly what you wanted it to and I added an offset variable in the function to shift the transit through the times. Without it I would be stuck with fitting transits to the beginning of the data set. Would it make sense to just include offset as an additional parameter? Let me know if this is kind of what you were thinking! I may try to script it up with the example data sets as well in the next couple hours.
 ***
 
 ### Week 3
