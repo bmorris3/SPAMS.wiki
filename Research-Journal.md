@@ -1,3 +1,6 @@
+### April 10 Meeting:  
+Doug and I made 2 new files, lcexperiments and timesexperiments to tamper with the light curves and times we're reading in. We read these into transit.py but got stuck on line 41 when we tried to define leastsq but didn't have enough arguments for lc.
+
 ### Week 4
 Simple transit models.
 
