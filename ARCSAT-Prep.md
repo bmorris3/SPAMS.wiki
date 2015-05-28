@@ -7,11 +7,10 @@ Targets that are good for observations in last week of May, early June. Sorted i
 Position  (Finder chart)| SDSS | SDSS g | Observed |
 ------------------------|------|--------|----------|
 [160401.31+083109.01](http://aladin.u-strasbg.fr/AladinLite/?target=16%2004%2001.31%20%2B08%2031%2009.01&fov=0.33&survey=P%2FSDSS9%2Fcolor) | | 18.550697 | |
-[160612.76+190801.32](http://aladin.u-strasbg.fr/AladinLite/?target=16%2006%2012.76%20%2B19%2008%2001.32&fov=0.02&survey=P%2FSDSS9%2Fcolor) | |20.622461 | |
+[171403.75+365810.56](http://aladin.u-strasbg.fr/AladinLite/?target=17%2014%2003.75%20%2B36%2058%2010.56&fov=0.02&survey=P%2FSDSS9%2Fcolor) | |18.696665| |
 [163310.02+184011.78](http://aladin.u-strasbg.fr/AladinLite/?target=16%2033%2010.02%20%2B18%2040%2011.78&fov=0.02&survey=P%2FSDSS9%2Fcolor) | |18.261942 | |
 [164224.39+452911.87](http://aladin.u-strasbg.fr/AladinLite/?target=16%2042%2024.39%20%2B45%2029%2011.87&fov=0.02&survey=P%2FSDSS9%2Fcolor) | |20.954727 | |
-[171403.75+365810.56](http://aladin.u-strasbg.fr/AladinLite/?target=17%2014%2003.75%20%2B36%2058%2010.56&fov=0.02&survey=P%2FSDSS9%2Fcolor) | |18.696665| |
-
+[160612.76+190801.32](http://aladin.u-strasbg.fr/AladinLite/?target=16%2006%2012.76%20%2B19%2008%2001.32&fov=0.02&survey=P%2FSDSS9%2Fcolor) | |20.622461 | |
 #### Less good
 Position  (Finder chart)| SDSS | SDSS g | Observed |
 ------------------------|------|--------|----------|
