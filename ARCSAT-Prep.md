@@ -11,4 +11,4 @@ Position  (Finder chart)| SDSS | SDSS g |
 [143350.80+071452.22](http://aladin.u-strasbg.fr/AladinLite/?target=14%2033%2050.80%20%2B07%2014%2052.22&fov=0.05&survey=P%2FSDSS9%2Fcolor) | SDSS J143350.82+071452.2 |16.769|
 [152819.04+075346.25](http://aladin.u-strasbg.fr/AladinLite/?target=15%2028%2019.04%20%2B07%2053%2046.25&fov=0.05&survey=P%2FSDSS9%2Fcolor) | |19.708|
 [153026.10+080027.90](http://aladin.u-strasbg.fr/AladinLite/?target=15%2030%2026.10%20%2B08%2000%2027.90&fov=0.05&survey=P%2FSDSS9%2Fcolor) | |17.992|
-[154815.24+213528.57](http://aladin.u-strasbg.fr/AladinLite/?target=15%2048%2015.24%20%2B21%2035%2028.57&fov=0.05&survey=P%2FSDSS9%2Fcolor) | |25.048|
+[154815.24+213528.57](http://aladin.u-strasbg.fr/AladinLite/?target=15%2048%2015.24%20%2B21%2035%2028.57&fov=0.05&survey=P%2FSDSS9%2Fcolor) | SDSS J154815.23+213528.4 |25.048|
