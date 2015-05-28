@@ -1,14 +1,13 @@
 # Upcoming Observations
 
 ### TARGETS 
+Targets that are good for observations in last week of May, early June. Sorted in order of g mag.
 Position  (Finder chart)| SDSS | SDSS g |
 ---------|------|--------|
+[143350.80+071452.22](http://aladin.u-strasbg.fr/AladinLite/?target=14%2033%2050.80%20%2B07%2014%2052.22&fov=0.05&survey=P%2FSDSS9%2Fcolor) | SDSS J143350.82+071452.2 |16.769|[132715.74+080055.22](http://aladin.u-strasbg.fr/AladinLite/?target=13%2027%2015.74%2B08%2000%2055.22&fov=0.08&survey=P%2FDSS2%2Fcolor) | SDSS J132715.73+080055.8 |17.824|
+[153026.10+080027.90](http://aladin.u-strasbg.fr/AladinLite/?target=15%2030%2026.10%20%2B08%2000%2027.90&fov=0.05&survey=P%2FSDSS9%2Fcolor) | |17.992|
 [120439.96+075916.08](http://aladin.u-strasbg.fr/AladinLite/?target=12%2004%2039.96%20%2B07%2059%2016.08&fov=0.31&survey=P%2FDSS2%2Fcolor) | SDSS J120440.03+075916.4 |17.938|
 [123838.90+132815.38](http://aladin.u-strasbg.fr/AladinLite/?target=1212%2038%2038.90%20%2B13%2028%2015.38&fov=0.18&survey=P%2FDSS2%2Fcolor) | 2MASS J12383913+1326505 |19.722|
 [132330.45+384929.10](http://aladin.u-strasbg.fr/AladinLite/?target=13%2023%2030.45%20%2B38%2049%2029.10&fov=0.08&survey=P%2FDSS2%2Fcolor) | USNO-A2.0 1275-08246627 |18.615|
-[132715.74+080055.22](http://aladin.u-strasbg.fr/AladinLite/?target=13%2027%2015.74%2B08%2000%2055.22&fov=0.08&survey=P%2FDSS2%2Fcolor) | SDSS J132715.73+080055.8 |17.824|
 [142525.77+230245.35](http://aladin.u-strasbg.fr/AladinLite/?target=14%2025%2025.77%20%2B23%2002%2045.35&fov=0.07&survey=P%2FSDSS9%2Fcolor) ||18.794|
-[143350.80+071452.22](http://aladin.u-strasbg.fr/AladinLite/?target=14%2033%2050.80%20%2B07%2014%2052.22&fov=0.05&survey=P%2FSDSS9%2Fcolor) | SDSS J143350.82+071452.2 |16.769|
 [152819.04+075346.25](http://aladin.u-strasbg.fr/AladinLite/?target=15%2028%2019.04%20%2B07%2053%2046.25&fov=0.05&survey=P%2FSDSS9%2Fcolor) | |19.708|
-[153026.10+080027.90](http://aladin.u-strasbg.fr/AladinLite/?target=15%2030%2026.10%20%2B08%2000%2027.90&fov=0.05&survey=P%2FSDSS9%2Fcolor) | |17.992|
-[154815.24+213528.57](http://aladin.u-strasbg.fr/AladinLite/?target=15%2048%2015.24%20%2B21%2035%2028.57&fov=0.05&survey=P%2FSDSS9%2Fcolor) | SDSS J154815.23+213528.4 |25.048|
