@@ -3,6 +3,16 @@
 ### TARGETS 
 Targets that are good for observations in last week of May, early June. Sorted in order of g mag.
 
+#### Pretty good
+Position  (Finder chart)| SDSS | SDSS g | Observed |
+------------------------|------|--------|----------|
+160401.31+083109.01 | | |
+160612.76+190801.32 | | |
+163310.02+184011.78 | | |
+164224.39+452911.87 | | |
+171403.75+365810.56 | | |
+
+#### Less good
 Position  (Finder chart)| SDSS | SDSS g | Observed |
 ------------------------|------|--------|----------|
 [143350.80+071452.22](http://aladin.u-strasbg.fr/AladinLite/?target=14%2033%2050.80%20%2B07%2014%2052.22&fov=0.05&survey=P%2FSDSS9%2Fcolor) | SDSS J143350.82+071452.2 |16.769||[132715.74+080055.22](http://aladin.u-strasbg.fr/AladinLite/?target=13%2027%2015.74%2B08%2000%2055.22&fov=0.08&survey=P%2FDSS2%2Fcolor) | SDSS J132715.73+080055.8 |17.824||
