@@ -1,7 +1,7 @@
 # Upcoming Observations
 
 ### TARGETS 
-Position | SDSS | SDSS g |
+Position  (Finder chart)| SDSS | SDSS g |
 ---------|------|--------|
 [120439.96+075916.08](http://aladin.u-strasbg.fr/AladinLite/?target=12%2004%2039.96%20%2B07%2059%2016.08&fov=0.31&survey=P%2FDSS2%2Fcolor) | SDSS J120440.03+075916.4 |17.938|
 [123838.90+132815.38](http://aladin.u-strasbg.fr/AladinLite/?target=1212%2038%2038.90%20%2B13%2028%2015.38&fov=0.18&survey=P%2FDSS2%2Fcolor) | 2MASS J12383913+1326505 |19.722|
