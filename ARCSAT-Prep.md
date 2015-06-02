@@ -10,11 +10,15 @@ Targets that are good for observations in last week of May, early June. Sorted i
 
 Target for Thurs/Fri Jun 4/5: 
 [WD 1653+385](http://simbad.harvard.edu/simbad/sim-id?submit=display&bibdisplay=refsum&bibyear1=1850&bibyear2=%24currentYear&Ident=%402919397&Name=WD+1653%2B385#lab_bib)
+
 RA: 16 54 45.69 
+
 Dec: +38 29 37.2
+
 [Finder chart](http://aladin.u-strasbg.fr/AladinLite/?target=WD%201653%2B385&fov=0.18&survey=P%2FDSS2%2Fcolor)
 
 ***
+
 #### Pretty good
 Position  (Finder chart)| SDSS | SDSS g | Observed |
 ------------------------|------|--------|----------|
