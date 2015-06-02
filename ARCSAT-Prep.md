@@ -1,6 +1,5 @@
 # Upcoming Observations
 
-
 ### Reminder: 
 KIC 871897 eclipse on Saturday night (starts at 23:35 MDT so getting on it around 23:00 would be good).  It ends at 04:44 which is near twilight, perhaps get another 15 min to get some out of eclipse, thus 2300-0500 on target.  Jim was doing g and i in sequence, around 1 min on each, but we could check with him about exact script.
 
@@ -9,6 +8,13 @@ Coords are: 20 05 14.080 +44 48 25.07 (J2000). [Finder chart](http://aladin.u-st
 ### WD TARGETS 
 Targets that are good for observations in last week of May, early June. Sorted in order of g mag.
 
+Target for Thurs/Fri Jun 4/5: 
+[WD 1653+385](http://simbad.harvard.edu/simbad/sim-id?submit=display&bibdisplay=refsum&bibyear1=1850&bibyear2=%24currentYear&Ident=%402919397&Name=WD+1653%2B385#lab_bib)
+RA: 16 54 45.69 
+Dec: +38 29 37.2
+[Finder chart](http://aladin.u-strasbg.fr/AladinLite/?target=WD%201653%2B385&fov=0.18&survey=P%2FDSS2%2Fcolor)
+
+***
 #### Pretty good
 Position  (Finder chart)| SDSS | SDSS g | Observed |
 ------------------------|------|--------|----------|
