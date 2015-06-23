@@ -18,6 +18,12 @@ Dec: +38 29 37.2
 
 [Finder chart](http://aladin.u-strasbg.fr/AladinLite/?target=WD%201653%2B385&fov=0.18&survey=P%2FDSS2%2Fcolor)
 
+#### Target for Jun 22
+
+Target: G226-29
+
+RA/Dec: 16:48:25.63718 +59:03:22.7020
+
 ***
 
 #### Pretty good
