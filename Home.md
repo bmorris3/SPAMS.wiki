@@ -36,3 +36,4 @@ Welcome to the SPAMS wiki!
     * Close the shutter
     * Take darks of the same exposure durations as the observations of the target star
     * Fill out the [nightlog](http://www.apo.nmsu.edu/Telescopes/ARCSAT/ObservingAids/ARCSATnightlog.html)
+    * Say goodnight to the observing specialist over TUI, make it clear that you're done with ARCSAT.
