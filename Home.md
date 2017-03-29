@@ -1,5 +1,9 @@
 Welcome to the SPAMS wiki!
 
-[Calendar](https://github.com/bmorris3/SPAMS/wiki/Calendar)
-
-[Research Journal](https://github.com/bmorris3/SPAMS/wiki/Research-Journal)
+### Quick Links
+* [ARCSAT observing manual](http://users.apo.nmsu.edu/~jwhueh/arcsat/userdoc/ARCSATUserDocumentation.pdf)
+* [ARCSAT observing schedule](http://www.apo.nmsu.edu/Telescopes/ARCSAT/ObsSchedules/index.html)
+* [Nightlog form](http://www.apo.nmsu.edu/Telescopes/ARCSAT/ObservingAids/ARCSATnightlog.html)
+* [Current weather status](http://weather.apo.nmsu.edu/cgi-bin/weather.py)
+* [Weather predictions](http://weather.apo.nmsu.edu)
+* [Infrared sky cam](http://irsc.apo.nmsu.edu), [optical sky cam](http://users.apo.nmsu.edu/~jwhueh/CloudCamera/live.html)
