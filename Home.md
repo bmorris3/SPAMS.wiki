@@ -7,6 +7,7 @@ Welcome to the SPAMS wiki!
 * [Current weather status](http://weather.apo.nmsu.edu/cgi-bin/weather.py)
 * [Weather predictions](http://weather.apo.nmsu.edu)
 * [Infrared sky cam](http://irsc.apo.nmsu.edu), [optical sky cam](http://users.apo.nmsu.edu/~jwhueh/CloudCamera/live.html)
+* [Instant finder charts via Aladin Lite](http://aladin.u-strasbg.fr/AladinLite/)
 
 ### Software
 * [TUI](http://www.apo.nmsu.edu/35m_operations/TUI-images/)
