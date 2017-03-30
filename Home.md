@@ -20,7 +20,7 @@ Welcome to the SPAMS wiki!
     * Sign in with username=`your name`, Program ID=`AS05`
     * Say hi to the observing specialists
 * Open your SSH tunnel
-    * Run this in a terminal: `ssh -L 1234:arcsat-tcs.apo.nmsu.edu:80 uwobserver@arcgateway.apo.nmsu.edu`. You'll be prompted for the password which changes each quarter - capitalization matters.
+    * Run this in a terminal: `ssh -L 1234:arcsat-tcs.apo.nmsu.edu:80 uwobserver@arcgateway.apo.nmsu.edu uwobserver@arcgateway.apo.nmsu.edu`. You'll be prompted for the password which changes each quarter - capitalization matters.
     * Open `http://localhost:1234` in your web browser
     * Sign in with username=`AS05` and the same password as for TUI.
 * Create an observing log
